@@ -14,5 +14,7 @@ git remote remove origin
 y para agregar tu repositorio
 
 ```
-git remote add [link de tu repositorio]
+git remote set-url origin [link de tu repositorio]
 ```
+se saca de acá
+
