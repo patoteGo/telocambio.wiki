@@ -16,5 +16,4 @@ y para agregar tu repositorio
 ```
 git remote set-url origin [link de tu repositorio]
 ```
-se saca de acá
 
