@@ -17,3 +17,10 @@ y para agregar tu repositorio
 git remote set-url origin [link de tu repositorio]
 ```
 
+de ahi solo hacer lo tipico, agregar los archivos y hacer commit si no lo has hecho y hacer un push
+
+```
+git add .
+git commit -m 'un comentario'
+git push origin master
+```
