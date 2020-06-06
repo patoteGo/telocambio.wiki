@@ -5,9 +5,9 @@ git checkout -b XX-descripcion-issue
 
 hacer un cambio para poder hacer un commit
 
-git add . 
-git commit -m 'mensaje commit'
-git push
+`git add . `
+`git commit -m 'mensaje commit'`
+`git push`
 
 y después en la página de github hacer un pull request de esa rama
 
